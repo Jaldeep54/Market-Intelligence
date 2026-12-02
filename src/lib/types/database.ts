@@ -392,6 +392,22 @@ export interface PushSubscriptionRow {
   updated_at: string;
 }
 
+// ---------------------------------------------------------------------------
+// Cell Capacity: admin-managed manufacturer capacity by technology. technology
+// is free text (not a CHECK-constrained enum like the Technology type above)
+// since this list is sourced from an external ALMM sheet whose categories
+// (e.g. "Thin Film") don't match that enum and may grow independently of it.
+// ---------------------------------------------------------------------------
+export interface CellCapacity {
+  id: string;
+  technology: string;
+  manufacturer: string;
+  capacity_mw: number;
+  display_order: number;
+  created_at: string;
+  updated_at: string;
+}
+
 export const NOT_DISCLOSED = "Not publicly disclosed";
 
 export function displayOrNotDisclosed(value: string | null | undefined): string {

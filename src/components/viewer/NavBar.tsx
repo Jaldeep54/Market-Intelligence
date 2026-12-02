@@ -66,6 +66,17 @@ export function NavBar({ companies }: { companies: Company[] }) {
             </Link>
 
             <Link
+              href="/cell-capacity"
+              className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors ${
+                pathname.startsWith("/cell-capacity")
+                  ? "bg-accent text-accent-foreground"
+                  : "text-muted hover:bg-background hover:text-foreground"
+              }`}
+            >
+              Cell Capacity
+            </Link>
+
+            <Link
               href="/prices"
               className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors ${
                 pathname.startsWith("/prices")
