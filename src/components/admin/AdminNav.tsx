@@ -13,6 +13,7 @@ const ITEMS = [
   { label: "News Sources", href: "/admin/sources" },
   { label: "Automation", href: "/admin/automation" },
   { label: "Company Management", href: "/admin/companies" },
+  { label: "Cell Capacity", href: "/admin/cell-capacity" },
   { label: "Price Trends", href: "/admin/prices" },
   { label: "Registered Users", href: "/admin/users" },
   { label: "User Activity", href: "/admin/activity" },

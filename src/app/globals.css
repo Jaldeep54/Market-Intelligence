@@ -20,6 +20,18 @@
      clearly as they do on plain --surface today. */
   --card-tint-a: #eff6ff; /* light blue */
   --card-tint-b: #f5f3ff; /* light violet */
+
+  /* Categorical chart palette (Cell Capacity's technology-share pie, and any
+     future multi-series chart). Fixed hue order, slots 1-4 of the dataviz
+     skill's validated 8-hue default -- validated via
+     scripts/validate_palette.js on the *adjacent* pairlist (pie slices sit
+     in a fixed ring, same check used for stacked bars/lines) against this
+     app's own --surface: all checks pass in both modes. Never reorder these
+     or cycle a 5th hue in -- fold extra categories into "Other" instead. */
+  --chart-1: #257de0; /* blue */
+  --chart-2: #f47230; /* orange */
+  --chart-3: #00b894; /* aqua */
+  --chart-4: #f2a600; /* yellow */
 }
 
 @theme inline {
@@ -52,6 +64,11 @@
        stay exactly as readable, just hue-shifted per card. */
     --card-tint-a: #101b2e; /* light blue */
     --card-tint-b: #191631; /* light violet */
+
+    --chart-1: #338ced;
+    --chart-2: #e76624;
+    --chart-3: #00a888;
+    --chart-4: #d28e05;
   }
 }
 
