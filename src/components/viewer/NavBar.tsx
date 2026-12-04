@@ -87,6 +87,17 @@ export function NavBar({ companies }: { companies: Company[] }) {
               Price Trends
             </Link>
 
+            <Link
+              href="/renewable-energy-trend"
+              className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors ${
+                pathname.startsWith("/renewable-energy-trend")
+                  ? "bg-accent text-accent-foreground"
+                  : "text-muted hover:bg-background hover:text-foreground"
+              }`}
+            >
+              Renewable Energy Trend
+            </Link>
+
             <button
               type="button"
               onClick={() => setFiltersOpen(true)}
