@@ -408,6 +408,28 @@ export interface CellCapacity {
   updated_at: string;
 }
 
+// ---------------------------------------------------------------------------
+// Renewable Energy Trend: India's installed power capacity by fiscal year.
+// Only the raw GW figures are stored -- YoY deltas/growth, source shares and
+// the total-vs-sources gap are derived in src/lib/data/installedCapacity.ts.
+// ---------------------------------------------------------------------------
+export interface InstalledCapacity {
+  id: string;
+  fiscal_year: string;
+  sort_order: number;
+  is_estimate: boolean;
+  total_gw: number;
+  thermal_gw: number;
+  large_hydro_gw: number;
+  nuclear_gw: number;
+  solar_gw: number;
+  wind_gw: number;
+  other_res_gw: number;
+  notes: string | null;
+  created_at: string;
+  updated_at: string;
+}
+
 export const NOT_DISCLOSED = "Not publicly disclosed";
 
 export function displayOrNotDisclosed(value: string | null | undefined): string {

@@ -15,6 +15,7 @@ const ITEMS = [
   { label: "Company Management", href: "/admin/companies" },
   { label: "Cell Capacity", href: "/admin/cell-capacity" },
   { label: "Price Trends", href: "/admin/prices" },
+  { label: "Renewable Energy Trend", href: "/admin/installed-capacity" },
   { label: "Registered Users", href: "/admin/users" },
   { label: "User Activity", href: "/admin/activity" },
 ];

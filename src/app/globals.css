@@ -32,6 +32,12 @@
   --chart-2: #f47230; /* orange */
   --chart-3: #00b894; /* aqua */
   --chart-4: #f2a600; /* yellow */
+  /* Slots 5-6, added for Renewable Energy Trend's 6-source charts. Re-validated
+     as a run of slots 1-6 (a prefix of the documented 8-hue order, so every
+     adjacent pair -- including these two new ones -- is exactly the sequence
+     already validated in palette.md): all checks pass in both modes. */
+  --chart-5: #ee7fac; /* magenta */
+  --chart-6: #008a17; /* green */
 }
 
 @theme inline {
@@ -69,6 +75,8 @@
     --chart-2: #e76624;
     --chart-3: #00a888;
     --chart-4: #d28e05;
+    --chart-5: #e24d8b;
+    --chart-6: #0aac23;
   }
 }
 
